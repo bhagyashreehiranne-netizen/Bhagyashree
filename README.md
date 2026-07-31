@@ -1,41 +1,62 @@
-# Bhagyashree# Hi there, I'm Bhagyashree Hiranne 👋
+# <p align="center">👋 Hi, I'm Bhagyashree Hiranne</p>
 
-### CSE (AIML) Graduate | Python & Generative AI Developer
-
-A forward-thinking Computer Science Engineer specializing in AI/ML and Generative AI. I focus on building production-ready applications using Large Language Models (LLMs), RAG pipelines, and autonomous agent frameworks.
-
----
-
-## 🛠️ Tech Stack & Skills
-
-- **Languages:** Python (NumPy, Pandas, Scikit-Learn), JavaScript, SQL
-- **Generative AI Frameworks:** LangChain, CrewAI, Hugging Face Transformers
-- **Core AI Concepts:** Prompt Engineering, Retrieval-Augmented Generation (RAG), Autonomous Agents
-- **Databases & Vector Search:** ChromaDB, FAISS, PostgreSQL
-- **Backend & Deployment:** FastAPI, Streamlit, Git/GitHub
+<p align="center">
+  <img src="https://demolab.com" alt="Typing SVG" />
+</p>
 
 ---
 
-## 🚀 Featured GenAI Projects
-
-### 🌐 [Language-Translation-Main](https://github.com)
-- **Description:** An advanced translation application built as part of my major coursework.
-- **Tech Stack:** Python, Deep Learning/NLP Frameworks
-
-### 🤖 [TaskBuddy](https://github.com)
-- **Description:** A task management web application focusing on modular components, routing, and efficient state management hooks.
-- **Tech Stack:** JavaScript, React, CSS
+### 👤 About Me
+- 🎓 **Education:** B.Tech in Computer Science Engineering (AIML) - Class of 2026
+- 🔍 **Looking For:** Entry-Level IT Roles / Generative AI Software Engineer Trainee
+- 💡 **Currently Learning:** Advanced RAG Frameworks, Multi-Agent Systems (CrewAI)
+- ⚙️ **Focus:** Transforming machine learning theory into live production code
 
 ---
 
-## 📈 GitHub Stats
+### 🛠️ Tech Stack
 
-![Bhagyashree's GitHub Stats](https://vercel.app)
-![Top Langs](https://vercel.app)
+#### 💻 Languages
+![Python](https://shields.io)
+![JavaScript](https://shields.io)
+![SQL](https://shields.io)
+
+#### 🤖 Generative AI & ML
+![LangChain](https://shields.io)
+![Hugging Face](https://shields.io)
+![NumPy](https://shields.io)
+![Pandas](https://shields.io)
+
+#### 🗄️ Databases & Tools
+![PostgreSQL](https://shields.io)
+![Git](https://shields.io)
+![GitHub](https://shields.io)
 
 ---
 
-## 🤝 Connect With Me
+### 🚀 Featured Projects
 
-- **LinkedIn:** [Insert your LinkedIn profile link here]
-- **Email:** [Insert your email address here]
+#### 🌐 [Language-Translation-Main](https://github.com)
+- Deep Learning / NLP framework implementation for automated phrase translation.
+- *Tech Stack:* Python, Core NLP Concepts
+
+#### 🤖 [TaskBuddy](https://github.com)
+- Task management application highlighting state handling hooks and clean directory structural components.
+- *Tech Stack:* JavaScript, React, Modular CSS
+
+---
+
+### 📈 GitHub Stats
+
+<p align="center">
+  <img src="https://vercel.app" alt="GitHub Stats" />
+</p>
+
+<p align="center">
+  <img src="https://vercel.app" alt="Top Languages" />
+</p>
+
+---
+
+### 🤝 Connect With Me
+- 📧 **Email:** bhagyashreehiranne@gmail.com'
